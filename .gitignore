@@ -1,0 +1,6 @@
+data/__pycahe__
+data/flickr8k
+outputs/
+*.pt
+*.pth
+*.ckpt
